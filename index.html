@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natural Crop | Perfect Pride CTC Tea — Shamli</title>
+  <style>
+    :root { --primary: #14532d; --dark: #0a361c; --accent: #b45309; --bg: #f5f9f6; --card: #ffffff; --text: #1c2421; --muted: #4b5d56; --border: #d5e2db; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    .demo-bar { background: #fff8e1; color: #7a4f01; text-align: center; padding: 6px 12px; font-size: 0.78rem; font-weight: 600; }
+    header { background: var(--primary); color: #fff; padding: 14px 20px; position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 1.05rem; font-weight: 700; }
+    .wa-btn { background: #25d366; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 0.85rem; font-weight: 600; }
+    .hero { max-width: 1060px; margin: 22px auto; padding: 34px 20px; background: linear-gradient(135deg, #dcfce7, #fef3c7); border-radius: 14px; border: 1px solid var(--border); text-align: center; }
+    .hero h2 { font-size: 1.75rem; color: var(--dark); margin-bottom: 10px; }
+    .hero p { color: var(--muted); max-width: 640px; margin: 0 auto 18px; font-size: 0.96rem; }
+    .cta-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .btn { padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-outline { background: #fff; color: var(--primary); border: 1px solid var(--primary); }
+    .container { max-width: 1060px; margin: 0 auto; padding: 8px 20px 48px; }
+    .section-title { font-size: 1.3rem; color: var(--dark); margin: 24px 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 600; color: var(--primary); background: #dcfce7; padding: 3px 8px; border-radius: 99px; margin-bottom: 8px; }
+    .card h3 { font-size: 1rem; margin-bottom: 4px; }
+    .price { font-size: 1.05rem; font-weight: 700; color: var(--dark); margin: 6px 0 12px; }
+    .order-btn { width: 100%; padding: 9px; background: #25d366; color: #fff; border: none; border-radius: 7px; font-weight: 600; cursor: pointer; }
+    .info-box { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-top: 28px; }
+    .info-box p { font-size: 0.92rem; color: var(--muted); margin-top: 6px; }
+    footer { text-align: center; padding: 18px; font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">Sample Website Preview prepared by HackKro Private Limited</div>
+  <header>
+    <h1>Natural Crop — Perfect Pride Tea</h1>
+    <a class="wa-btn" href="https://wa.me/919719006500?text=Namaste%20Natural%20Crop%2C%20mujhe%20Perfect%20Pride%20Tea%20order%20karni%20hai." target="_blank">Order on WhatsApp</a>
+  </header>
+
+  <section class="hero">
+    <h2>Rich Aroma CTC Tea Direct from Natural Crop</h2>
+    <p>Order Perfect Pride Premium &amp; Regular CTC Tea directly on WhatsApp — zero marketplace commission for home buyers and retail shopkeepers.</p>
+    <div class="cta-row">
+      <a href="#products" class="btn btn-primary">View Tea Packs</a>
+      <a href="https://wa.me/919719006500?text=Namaste%2C%20mujhe%20shop%20ke%20liye%20carton%20%2F%20wholesale%20rate%20chahiye." target="_blank" class="btn btn-outline">Retailer / Carton Supply</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title" id="products">Our Tea Range</h2>
+    <div class="grid" id="grid"></div>
+    <div class="info-box">
+      <h3>Contact Details</h3>
+      <p><strong>Organization:</strong> Natural Crop</p>
+      <p><strong>Contact Person:</strong> Amit Saini</p>
+      <p><strong>Address:</strong> Vill- Rashidgarh, P.S.- Bhawan, District- Shamli, UP - 247777</p>
+      <p><strong>Phone:</strong> +91 9719006500 | <strong>Email:</strong> naturalcrop.organic@gmail.com</p>
+    </div>
+  </main>
+
+  <footer>© 2026 Natural Crop | Demo by HackKro Private Limited (+91 9694793883)</footer>
+
+  <script>
+    const PHONE = "919719006500";
+    const PRODUCTS = [
+      { category: "CTC Tea", name: "Perfect Pride Premium CTC Tea (250g)", price: "Ask on WhatsApp" },
+      { category: "CTC Tea", name: "Perfect Pride Regular CTC Tea (250g)", price: "Ask on WhatsApp" },
+      { category: "Bulk Supply", name: "Retailer / Shopkeeper Carton Order", price: "Wholesale Rate" }
+    ];
+    const grid = document.getElementById("grid");
+    PRODUCTS.forEach(p => {
+      const url = `https://wa.me/${PHONE}?text=${encodeURIComponent(`Namaste Natural Crop, mujhe *${p.name}* order karna hai.`)}`;
+      grid.innerHTML += `<div class="card"><div><span class="badge">${p.category}</span><h3>${p.name}</h3><div class="price">${p.price}</div></div><button class="order-btn" onclick="window.open('${url}','_blank')">Order via WhatsApp</button></div>`;
+    });
+  </script>
+</body>
+</html>
